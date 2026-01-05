@@ -1,0 +1,58 @@
+.problem-layout {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #020617, #020b2d);
+  color: #e5e7eb;
+}
+
+/* LEFT PANEL */
+.problem-left {
+  padding: 30px;
+  overflow-y: auto;
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.problem-left h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.problem-left section {
+  margin-top: 22px;
+}
+
+.problem-left h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #93c5fd;
+}
+
+.problem-left pre {
+  background: rgba(255,255,255,0.05);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  overflow-x: auto;
+}
+
+/* BADGES */
+.badge {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.easy { background: #16a34a; }
+.medium { background: #facc15; color: black; }
+.hard { background: #dc2626; }
+
+/* RIGHT PANEL */
+.problem-right {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
